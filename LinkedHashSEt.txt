@@ -1,0 +1,19 @@
+import java.util.List;
+import java.util.Scanner;
+import java.util.LinkedHashSet;
+public class Main
+{
+	public static void main(String[] args) {
+  LinkedHashSet<String>csbs=new LinkedHashSet<>();
+  csbs.add("VV;");
+  csbs.add("KAni");
+  csbs.add("Harisre");
+  csbs.add("Thanu");
+LinkedHashSet<String>ece=new LinkedHashSet<>();
+  ece.add("Bavan");
+  ece.add("Dharini");
+  ece.add("Kanika");
+  System.out.println("CSBS List:"+csbs);
+  System.out.println("ECE List:"+ece);
+  
+}

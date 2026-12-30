@@ -1,0 +1,19 @@
+import java.util.HashMap;
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+    Scanner sc =new Scanner(System.in);
+    HashMap<Integer,String> stu=new HashMap<>();
+    stu.put(1,"Arul");
+    stu.put(2,"Aghil");
+    stu.put(3,"Abi");
+    stu.put(4,"Bavaa");
+    stu.put(5,"Kanu");
+    System.out.println("Student details"+stu);
+     System.out.println("Student keys"+stu.keySet());
+      System.out.println("Student values"+stu.values());
+       System.out.println("Student contains reg no"+stu.containsKey(5));
+    
+	}
+}

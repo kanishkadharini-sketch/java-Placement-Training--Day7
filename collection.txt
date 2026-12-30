@@ -1,0 +1,32 @@
+import java.util.*;
+import java.util.Collections;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+
+System.out.print("Enter no:");
+int no=sc.nextInt();
+
+sc.nextInt();
+sc.nextLine();
+ArrayList<String> list1=new ArrayList<>();
+
+for(int i=1;i<=no;i++){
+   System.out.print("Enter Elements"+i+":");
+   list1.add(sc.nextLine());
+}
+System.out.println("Students List:" +list1);//display list as Python list
+System.out.println("Enter Name to remove : ");
+list1.remove(sc.nextLine());
+System.out.println("List after removed students:"+list1);
+Collections.sort(list1);
+System.out.println("List after sorted students:"+list1);
+Collections.reverse(list1);
+System.out.println("List after reversed students:"+list1);
+System.out.println("Total students:"+list1.size());
+   System.out.println("Enter index to get students:");
+   int idx=sc.nextInt();
+System.out.println("Searched students:"+list1.get(2));
+}
+} 

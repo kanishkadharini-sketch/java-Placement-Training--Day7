@@ -1,0 +1,30 @@
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+ArrayList<Integer> list=new ArrayList<>();
+System.out.print("Enter no:");
+int no=sc.nextInt();
+for(int i=1;i<=no;i++){
+   System.out.print("Enter Elements"+i+":");
+   list.add(sc.nextInt());
+}
+sc.nextInt();
+ArrayList<String> list1=new ArrayList<>();
+System.out.print("Enter no:");
+sc.nextInt();
+for(int i=1;i<=no;i++){
+   System.out.print("Enter Elements"+i+":");
+   list1.add(sc.next());
+}
+List obj=new ArrayList();
+obj.add(list);
+obj.add(list1);
+    for(Object o:list)
+      System.out.println(o.toString());
+
+
+
+}
+}
